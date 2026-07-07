@@ -2,7 +2,6 @@ import { Button } from '@/components/ui/button';
 import { Mail, Phone, Send } from 'lucide-react';
 
 const ContactSection = () => {
-
   const user = 'alvison';
   const domain = 'gmail.com';
   const email = `${user}@${domain}`;

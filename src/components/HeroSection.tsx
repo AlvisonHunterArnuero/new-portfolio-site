@@ -48,12 +48,15 @@ const HeroSection = () => {
               <span className="text-gradient">Alvison Hunter</span>
             </h1>
             <p className="font-mono uppercase text-muted-foreground text-sm md:text-lg mb-8">
-              JavaScript | TypeScript | Python | C# | Golang
+              React | Next.js | TypeScript | Node.js | PostgreSQL |
+              Python | AI/LLM Integration
             </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
-              Full-Stack Software Engineer specializing in scalable
-              web applications, modern frontend frameworks, and
-              cloud-native backend solutions.
+              AI-Integrated Full-Stack Engineer with 10+ years of
+              experience designing and delivering scalable,
+              high-performance web platforms across modern frontend
+              and backend ecosystems. Passionate about leveraging AI and LLMs to enhance
+              user experiences and streamline development workflows.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
