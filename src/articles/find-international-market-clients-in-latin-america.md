@@ -1,6 +1,6 @@
 ---
 title: How to Find Clients in Latin America (and Why You Should Build Your Business for International Markets)
-date: 2025-03-01
+date: 2026-03-01
 author: Alvison Hunter
 slug: find-international-market-clients
 description: A practical guide for freelancers, entrepreneurs, and digital professionals relocating to Latin America. Learn how to build a credible online presence, attract international clients, and grow a sustainable business through branding, web development, SEO, and digital marketing
