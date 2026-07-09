@@ -206,8 +206,6 @@ Remember, you're not just building a website or creating a LinkedIn profile—yo
 
 Your next client is already searching online for the services you offer. The question is: **will they find your business—or your competitor's?**
 
-Your next client is already searching online for the services you offer. The question is: **will they find your business—or your competitor's?**
-
 If you're ready to establish a professional online presence and turn your website into a powerful lead-generation tool, **[contact me](https://alvisonhunter.com/)**. I'll help you build a modern website, improve your search visibility with SEO, optimize your branding, and create a digital strategy designed for long-term business growth.
 
 
