@@ -201,7 +201,18 @@ a {
   color: #FACC15;
 }
 
+table thead tr th {
+  color: #FACC15 !important;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+}
 
+table tbody td {
+  color: #aaacff !important;
+  text-transform: capitalize;
+}
 
 
 @layer utilities {
